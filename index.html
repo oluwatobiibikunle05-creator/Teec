@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Football Manager 2026</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("assets/stadium.jpg");
+background-size:cover;
+background-position:center;
+overflow:hidden;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:34px;
+font-weight:700;
+color:#19ff84;
+}
+
+.profile{
+display:flex;
+gap:20px;
+font-size:18px;
+}
+
+.grid{
+width:92%;
+margin:auto;
+margin-top:40px;
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border-radius:18px;
+
+padding:35px;
+
+cursor:pointer;
+
+transition:.35s;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.1);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+background:#16c55f;
+
+}
+
+.card h2{
+
+margin-bottom:12px;
+
+}
+
+.card p{
+
+font-size:14px;
+
+color:#eee;
+
+}
+
+footer{
+
+position:absolute;
+
+bottom:15px;
+
+width:100%;
+
+text-align:center;
+
+color:#ddd;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+⚽ ULTIMATE FOOTBALL 2026
+</div>
+
+<div class="profile">
+
+<div>💰 250M</div>
+
+<div>🪙 5,000</div>
+
+<div>⭐ Level 1</div>
+
+</div>
+
+</header>
+
+<div class="grid">
+
+<div class="card" onclick="location.href='career.html'">
+<h2>Career Mode</h2>
+<p>Build your legacy and manage your dream club.</p>
+</div>
+
+<div class="card" onclick="location.href='ultimate-team.html'">
+<h2>Ultimate Team</h2>
+<p>Create your strongest squad and compete worldwide.</p>
+</div>
+
+<div class="card" onclick="location.href='online.html'">
+<h2>Online Matches</h2>
+<p>Challenge players from around the world.</p>
+</div>
+
+<div class="card" onclick="location.href='transfers.html'">
+<h2>Transfer Market</h2>
+<p>Buy, sell and negotiate player transfers.</p>
+</div>
+
+<div class="card" onclick="location.href='tournaments.html'">
+<h2>Tournaments</h2>
+<p>League, Cup, Champions and International competitions.</p>
+</div>
+
+<div class="card" onclick="location.href='training.html'">
+<h2>Training</h2>
+<p>Improve player ratings and fitness.</p>
+</div>
+
+<div class="card" onclick="location.href='club.html'">
+<h2>Club</h2>
+<p>Upgrade your stadium and facilities.</p>
+</div>
+
+<div class="card" onclick="location.href='store.html'">
+<h2>Store</h2>
+<p>Purchase kits, boots and premium items.</p>
+</div>
+
+<div class="card" onclick="location.href='settings.html'">
+<h2>Settings</h2>
+<p>Graphics, controls, language and audio.</p>
+</div>
+
+</div>
+
+<footer>
+
+Ultimate Football 2026 • Version 1.0
+
+</footer>
+
+</body>
+</html>
